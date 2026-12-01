@@ -58,6 +58,11 @@ try:
 except ImportError:
     pass
 try:
+    from ro_data_frizerii2 import IMG as _FZI
+    IMG.update(_FZI)
+except ImportError:
+    pass
+try:
     from ro_data_spal_od import IMG as _SOI
     IMG.update(_SOI)
 except ImportError:

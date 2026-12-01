@@ -403,3 +403,8 @@ try:
     SITES += _PD
 except ImportError:
     pass
+try:
+    from ro_data_frizerii2 import SITES as _FZ
+    SITES += _FZ
+except ImportError:
+    pass
