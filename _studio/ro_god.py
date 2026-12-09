@@ -63,6 +63,11 @@ try:
 except ImportError:
     pass
 try:
+    from ro_data_lista_1209 import IMG as _L1209I
+    IMG.update(_L1209I)
+except ImportError:
+    pass
+try:
     from ro_data_spal_od import IMG as _SOI
     IMG.update(_SOI)
 except ImportError:

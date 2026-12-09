@@ -408,3 +408,8 @@ try:
     SITES += _FZ
 except ImportError:
     pass
+try:
+    from ro_data_lista_1209 import SITES as _L1209
+    SITES += _L1209
+except ImportError:
+    pass
