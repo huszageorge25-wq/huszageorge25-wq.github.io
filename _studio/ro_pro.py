@@ -413,3 +413,8 @@ try:
     SITES += _L1209
 except ImportError:
     pass
+try:
+    from ro_data_cafe_ph import SITES as _CPH
+    SITES += _CPH
+except ImportError:
+    pass

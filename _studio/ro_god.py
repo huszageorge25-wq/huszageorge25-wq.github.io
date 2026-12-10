@@ -72,6 +72,11 @@ try:
     IMG.update(_SOI)
 except ImportError:
     pass
+try:
+    from ro_data_cafe_ph import IMG as _CPHI
+    IMG.update(_CPHI)
+except ImportError:
+    pass
 
 
 def words(text):
