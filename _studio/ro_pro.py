@@ -418,3 +418,8 @@ try:
     SITES += _CPH
 except ImportError:
     pass
+try:
+    from ro_data_rest_pt import SITES as _RPT
+    SITES += _RPT
+except ImportError:
+    pass

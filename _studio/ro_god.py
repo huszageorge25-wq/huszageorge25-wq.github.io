@@ -77,6 +77,11 @@ try:
     IMG.update(_CPHI)
 except ImportError:
     pass
+try:
+    from ro_data_rest_pt import IMG as _RPTI
+    IMG.update(_RPTI)
+except ImportError:
+    pass
 
 
 def words(text):
